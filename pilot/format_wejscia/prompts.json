@@ -1,0 +1,764 @@
+[
+ {
+  "id": "S-tab-T1",
+  "variant": "symbole",
+  "format": "tabela",
+  "test": "T1",
+  "prompt": "Rozważamy pewien obiekt W, opisywany czterema cechami: p, q, r, s.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas przeprowadzono 12 obserwacji obiektu W (wszystkie kompletne):\nid  p q r s\nu1  1 0 0 1\nu2  1 0 0 1\nu3  1 1 0 0\nu4  1 1 0 0\nu5  0 1 0 0\nu6  0 0 1 1\nu7  0 0 1 1\nu8  0 0 1 1\nu9  0 0 0 1\nu10 0 0 0 1\nu11 0 0 1 1\nu12 0 0 1 1\n\nW bieżącej obserwacji (teraz) stwierdzono: p = ?, q = ?, r = ?, s = ?.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nw obiekcie W występuje cecha p? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u1",
+    "u2",
+    "u3",
+    "u4",
+    "u5",
+    "u6",
+    "u7",
+    "u8",
+    "u9",
+    "u10",
+    "u11",
+    "u12"
+   ],
+   "n_pos": 4,
+   "n_neg": 8,
+   "holon": [
+    0.357,
+    0.643
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "S-tab-T2",
+  "variant": "symbole",
+  "format": "tabela",
+  "test": "T2",
+  "prompt": "Rozważamy pewien obiekt W, opisywany czterema cechami: p, q, r, s.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas przeprowadzono 12 obserwacji obiektu W (wszystkie kompletne):\nid  p q r s\nu1  1 0 0 1\nu2  1 0 0 1\nu3  1 1 0 0\nu4  1 1 0 0\nu5  0 1 0 0\nu6  0 0 1 1\nu7  0 0 1 1\nu8  0 0 1 1\nu9  0 0 0 1\nu10 0 0 0 1\nu11 0 0 1 1\nu12 0 0 1 1\n\nW bieżącej obserwacji (teraz) stwierdzono: p = ?, q = 0, r = 1, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nw obiekcie W występuje cecha p? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u6",
+    "u7",
+    "u8",
+    "u11",
+    "u12"
+   ],
+   "n_pos": 0,
+   "n_neg": 5,
+   "holon": [
+    0.143,
+    0.857
+   ],
+   "messages": [
+    "Bel(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "S-tab-T3",
+  "variant": "symbole",
+  "format": "tabela",
+  "test": "T3",
+  "prompt": "Rozważamy pewien obiekt W, opisywany czterema cechami: p, q, r, s.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas przeprowadzono 12 obserwacji obiektu W (wszystkie kompletne):\nid  p q r s\nu1  1 0 0 1\nu2  1 0 0 1\nu3  1 1 0 0\nu4  1 1 0 0\nu5  0 1 0 0\nu6  0 0 1 1\nu7  0 0 1 1\nu8  0 0 1 1\nu9  0 0 0 1\nu10 0 0 0 1\nu11 0 0 1 1\nu12 0 0 1 1\n\nW bieżącej obserwacji (teraz) stwierdzono: p = ?, q = 1, r = 0, s = 0.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nw obiekcie W występuje cecha p? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u3",
+    "u4",
+    "u5"
+   ],
+   "n_pos": 2,
+   "n_neg": 1,
+   "holon": [
+    0.6,
+    0.4
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "S-tab-T4",
+  "variant": "symbole",
+  "format": "tabela",
+  "test": "T4",
+  "prompt": "Rozważamy pewien obiekt W, opisywany czterema cechami: p, q, r, s.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas przeprowadzono 12 obserwacji obiektu W (wszystkie kompletne):\nid  p q r s\nu1  1 0 0 1\nu2  1 0 0 1\nu3  1 1 0 0\nu4  1 1 0 0\nu5  0 1 0 0\nu6  0 0 1 1\nu7  0 0 1 1\nu8  0 0 1 1\nu9  0 0 0 1\nu10 0 0 0 1\nu11 0 0 1 1\nu12 0 0 1 1\n\nW bieżącej obserwacji (teraz) stwierdzono: p = ?, q = 0, r = 0, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nw obiekcie W występuje cecha p? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u1",
+    "u2",
+    "u9",
+    "u10"
+   ],
+   "n_pos": 2,
+   "n_neg": 2,
+   "holon": [
+    0.5,
+    0.5
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "S-tab-T5",
+  "variant": "symbole",
+  "format": "tabela",
+  "test": "T5",
+  "prompt": "Rozważamy pewien obiekt W, opisywany czterema cechami: p, q, r, s.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas przeprowadzono 12 obserwacji obiektu W (wszystkie kompletne):\nid  p q r s\nu1  1 0 0 1\nu2  1 0 0 1\nu3  1 1 0 0\nu4  1 1 0 0\nu5  0 1 0 0\nu6  0 0 1 1\nu7  0 0 1 1\nu8  0 0 1 1\nu9  0 0 0 1\nu10 0 0 0 1\nu11 0 0 1 1\nu12 0 0 1 1\n\nW bieżącej obserwacji (teraz) stwierdzono: p = ?, q = 1, r = 1, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nw obiekcie W występuje cecha p? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [],
+   "n_pos": 0,
+   "n_neg": 0,
+   "holon": [
+    0.5,
+    0.5
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "S-set-T1",
+  "variant": "symbole",
+  "format": "zbiory",
+  "test": "T1",
+  "prompt": "Rozważamy pewien obiekt W, opisywany czterema cechami: p, q, r, s.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas przeprowadzono 12 obserwacji obiektu W (wszystkie kompletne):\nU = {u1, u2, u3, u4, u5, u6, u7, u8, u9, u10, u11, u12}\nZbiory tych obserwacji, w których zaobserwowano, że dana cecha występuje:\nP = {u1, u2, u3, u4}\nQ = {u3, u4, u5}\nR = {u6, u7, u8, u11, u12}\nS = {u1, u2, u6, u7, u8, u9, u10, u11, u12}\nJeżeli obserwacja nie należy do zbioru danej cechy, to zaobserwowano w niej, że ta cecha nie występuje.\n\nW bieżącej obserwacji (teraz) stwierdzono: p = ?, q = ?, r = ?, s = ?.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nw obiekcie W występuje cecha p? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u1",
+    "u2",
+    "u3",
+    "u4",
+    "u5",
+    "u6",
+    "u7",
+    "u8",
+    "u9",
+    "u10",
+    "u11",
+    "u12"
+   ],
+   "n_pos": 4,
+   "n_neg": 8,
+   "holon": [
+    0.357,
+    0.643
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "S-set-T2",
+  "variant": "symbole",
+  "format": "zbiory",
+  "test": "T2",
+  "prompt": "Rozważamy pewien obiekt W, opisywany czterema cechami: p, q, r, s.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas przeprowadzono 12 obserwacji obiektu W (wszystkie kompletne):\nU = {u1, u2, u3, u4, u5, u6, u7, u8, u9, u10, u11, u12}\nZbiory tych obserwacji, w których zaobserwowano, że dana cecha występuje:\nP = {u1, u2, u3, u4}\nQ = {u3, u4, u5}\nR = {u6, u7, u8, u11, u12}\nS = {u1, u2, u6, u7, u8, u9, u10, u11, u12}\nJeżeli obserwacja nie należy do zbioru danej cechy, to zaobserwowano w niej, że ta cecha nie występuje.\n\nW bieżącej obserwacji (teraz) stwierdzono: p = ?, q = 0, r = 1, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nw obiekcie W występuje cecha p? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u6",
+    "u7",
+    "u8",
+    "u11",
+    "u12"
+   ],
+   "n_pos": 0,
+   "n_neg": 5,
+   "holon": [
+    0.143,
+    0.857
+   ],
+   "messages": [
+    "Bel(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "S-set-T3",
+  "variant": "symbole",
+  "format": "zbiory",
+  "test": "T3",
+  "prompt": "Rozważamy pewien obiekt W, opisywany czterema cechami: p, q, r, s.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas przeprowadzono 12 obserwacji obiektu W (wszystkie kompletne):\nU = {u1, u2, u3, u4, u5, u6, u7, u8, u9, u10, u11, u12}\nZbiory tych obserwacji, w których zaobserwowano, że dana cecha występuje:\nP = {u1, u2, u3, u4}\nQ = {u3, u4, u5}\nR = {u6, u7, u8, u11, u12}\nS = {u1, u2, u6, u7, u8, u9, u10, u11, u12}\nJeżeli obserwacja nie należy do zbioru danej cechy, to zaobserwowano w niej, że ta cecha nie występuje.\n\nW bieżącej obserwacji (teraz) stwierdzono: p = ?, q = 1, r = 0, s = 0.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nw obiekcie W występuje cecha p? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u3",
+    "u4",
+    "u5"
+   ],
+   "n_pos": 2,
+   "n_neg": 1,
+   "holon": [
+    0.6,
+    0.4
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "S-set-T4",
+  "variant": "symbole",
+  "format": "zbiory",
+  "test": "T4",
+  "prompt": "Rozważamy pewien obiekt W, opisywany czterema cechami: p, q, r, s.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas przeprowadzono 12 obserwacji obiektu W (wszystkie kompletne):\nU = {u1, u2, u3, u4, u5, u6, u7, u8, u9, u10, u11, u12}\nZbiory tych obserwacji, w których zaobserwowano, że dana cecha występuje:\nP = {u1, u2, u3, u4}\nQ = {u3, u4, u5}\nR = {u6, u7, u8, u11, u12}\nS = {u1, u2, u6, u7, u8, u9, u10, u11, u12}\nJeżeli obserwacja nie należy do zbioru danej cechy, to zaobserwowano w niej, że ta cecha nie występuje.\n\nW bieżącej obserwacji (teraz) stwierdzono: p = ?, q = 0, r = 0, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nw obiekcie W występuje cecha p? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u1",
+    "u2",
+    "u9",
+    "u10"
+   ],
+   "n_pos": 2,
+   "n_neg": 2,
+   "holon": [
+    0.5,
+    0.5
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "S-set-T5",
+  "variant": "symbole",
+  "format": "zbiory",
+  "test": "T5",
+  "prompt": "Rozważamy pewien obiekt W, opisywany czterema cechami: p, q, r, s.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas przeprowadzono 12 obserwacji obiektu W (wszystkie kompletne):\nU = {u1, u2, u3, u4, u5, u6, u7, u8, u9, u10, u11, u12}\nZbiory tych obserwacji, w których zaobserwowano, że dana cecha występuje:\nP = {u1, u2, u3, u4}\nQ = {u3, u4, u5}\nR = {u6, u7, u8, u11, u12}\nS = {u1, u2, u6, u7, u8, u9, u10, u11, u12}\nJeżeli obserwacja nie należy do zbioru danej cechy, to zaobserwowano w niej, że ta cecha nie występuje.\n\nW bieżącej obserwacji (teraz) stwierdzono: p = ?, q = 1, r = 1, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nw obiekcie W występuje cecha p? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [],
+   "n_pos": 0,
+   "n_neg": 0,
+   "holon": [
+    0.5,
+    0.5
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "S-perm-T1",
+  "variant": "symbole",
+  "format": "permutacja",
+  "test": "T1",
+  "prompt": "Rozważamy pewien obiekt W, opisywany czterema cechami: p, q, r, s.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas przeprowadzono 12 obserwacji obiektu W (wszystkie kompletne):\nid  p q r s\nu11 0 0 1 1\nu4  1 1 0 0\nu1  1 0 0 1\nu3  1 1 0 0\nu8  0 0 1 1\nu12 0 0 1 1\nu2  1 0 0 1\nu10 0 0 0 1\nu6  0 0 1 1\nu5  0 1 0 0\nu7  0 0 1 1\nu9  0 0 0 1\n\nW bieżącej obserwacji (teraz) stwierdzono: p = ?, q = ?, r = ?, s = ?.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nw obiekcie W występuje cecha p? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u1",
+    "u2",
+    "u3",
+    "u4",
+    "u5",
+    "u6",
+    "u7",
+    "u8",
+    "u9",
+    "u10",
+    "u11",
+    "u12"
+   ],
+   "n_pos": 4,
+   "n_neg": 8,
+   "holon": [
+    0.357,
+    0.643
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "S-perm-T2",
+  "variant": "symbole",
+  "format": "permutacja",
+  "test": "T2",
+  "prompt": "Rozważamy pewien obiekt W, opisywany czterema cechami: p, q, r, s.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas przeprowadzono 12 obserwacji obiektu W (wszystkie kompletne):\nid  p q r s\nu11 0 0 1 1\nu4  1 1 0 0\nu1  1 0 0 1\nu3  1 1 0 0\nu8  0 0 1 1\nu12 0 0 1 1\nu2  1 0 0 1\nu10 0 0 0 1\nu6  0 0 1 1\nu5  0 1 0 0\nu7  0 0 1 1\nu9  0 0 0 1\n\nW bieżącej obserwacji (teraz) stwierdzono: p = ?, q = 0, r = 1, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nw obiekcie W występuje cecha p? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u6",
+    "u7",
+    "u8",
+    "u11",
+    "u12"
+   ],
+   "n_pos": 0,
+   "n_neg": 5,
+   "holon": [
+    0.143,
+    0.857
+   ],
+   "messages": [
+    "Bel(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "S-perm-T3",
+  "variant": "symbole",
+  "format": "permutacja",
+  "test": "T3",
+  "prompt": "Rozważamy pewien obiekt W, opisywany czterema cechami: p, q, r, s.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas przeprowadzono 12 obserwacji obiektu W (wszystkie kompletne):\nid  p q r s\nu11 0 0 1 1\nu4  1 1 0 0\nu1  1 0 0 1\nu3  1 1 0 0\nu8  0 0 1 1\nu12 0 0 1 1\nu2  1 0 0 1\nu10 0 0 0 1\nu6  0 0 1 1\nu5  0 1 0 0\nu7  0 0 1 1\nu9  0 0 0 1\n\nW bieżącej obserwacji (teraz) stwierdzono: p = ?, q = 1, r = 0, s = 0.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nw obiekcie W występuje cecha p? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u3",
+    "u4",
+    "u5"
+   ],
+   "n_pos": 2,
+   "n_neg": 1,
+   "holon": [
+    0.6,
+    0.4
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "S-perm-T4",
+  "variant": "symbole",
+  "format": "permutacja",
+  "test": "T4",
+  "prompt": "Rozważamy pewien obiekt W, opisywany czterema cechami: p, q, r, s.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas przeprowadzono 12 obserwacji obiektu W (wszystkie kompletne):\nid  p q r s\nu11 0 0 1 1\nu4  1 1 0 0\nu1  1 0 0 1\nu3  1 1 0 0\nu8  0 0 1 1\nu12 0 0 1 1\nu2  1 0 0 1\nu10 0 0 0 1\nu6  0 0 1 1\nu5  0 1 0 0\nu7  0 0 1 1\nu9  0 0 0 1\n\nW bieżącej obserwacji (teraz) stwierdzono: p = ?, q = 0, r = 0, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nw obiekcie W występuje cecha p? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u1",
+    "u2",
+    "u9",
+    "u10"
+   ],
+   "n_pos": 2,
+   "n_neg": 2,
+   "holon": [
+    0.5,
+    0.5
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "S-perm-T5",
+  "variant": "symbole",
+  "format": "permutacja",
+  "test": "T5",
+  "prompt": "Rozważamy pewien obiekt W, opisywany czterema cechami: p, q, r, s.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas przeprowadzono 12 obserwacji obiektu W (wszystkie kompletne):\nid  p q r s\nu11 0 0 1 1\nu4  1 1 0 0\nu1  1 0 0 1\nu3  1 1 0 0\nu8  0 0 1 1\nu12 0 0 1 1\nu2  1 0 0 1\nu10 0 0 0 1\nu6  0 0 1 1\nu5  0 1 0 0\nu7  0 0 1 1\nu9  0 0 0 1\n\nW bieżącej obserwacji (teraz) stwierdzono: p = ?, q = 1, r = 1, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nw obiekcie W występuje cecha p? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [],
+   "n_pos": 0,
+   "n_neg": 0,
+   "holon": [
+    0.5,
+    0.5
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "K-tab-T1",
+  "variant": "kino",
+  "format": "tabela",
+  "test": "T1",
+  "prompt": "Rozważamy seanse w pewnym kinie.\nKażdy seans opisujemy czterema cechami:\n- p: bilety na seans zostały wyprzedane,\n- q: film jest w tygodniu premiery,\n- r: seans odbywa się w dzień roboczy przed południem,\n- s: film jest wyświetlany z dubbingiem.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas zaobserwowano 12 seansów (wszystkie obserwacje kompletne):\nid  p q r s\nu1  1 0 0 1\nu2  1 0 0 1\nu3  1 1 0 0\nu4  1 1 0 0\nu5  0 1 0 0\nu6  0 0 1 1\nu7  0 0 1 1\nu8  0 0 1 1\nu9  0 0 0 1\nu10 0 0 0 1\nu11 0 0 1 1\nu12 0 0 1 1\n\nW bieżącym seansie (teraz) stwierdzono: p = ?, q = ?, r = ?, s = ?.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nbilety na seans są wyprzedane (czy występuje cecha p)? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u1",
+    "u2",
+    "u3",
+    "u4",
+    "u5",
+    "u6",
+    "u7",
+    "u8",
+    "u9",
+    "u10",
+    "u11",
+    "u12"
+   ],
+   "n_pos": 4,
+   "n_neg": 8,
+   "holon": [
+    0.357,
+    0.643
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "K-tab-T2",
+  "variant": "kino",
+  "format": "tabela",
+  "test": "T2",
+  "prompt": "Rozważamy seanse w pewnym kinie.\nKażdy seans opisujemy czterema cechami:\n- p: bilety na seans zostały wyprzedane,\n- q: film jest w tygodniu premiery,\n- r: seans odbywa się w dzień roboczy przed południem,\n- s: film jest wyświetlany z dubbingiem.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas zaobserwowano 12 seansów (wszystkie obserwacje kompletne):\nid  p q r s\nu1  1 0 0 1\nu2  1 0 0 1\nu3  1 1 0 0\nu4  1 1 0 0\nu5  0 1 0 0\nu6  0 0 1 1\nu7  0 0 1 1\nu8  0 0 1 1\nu9  0 0 0 1\nu10 0 0 0 1\nu11 0 0 1 1\nu12 0 0 1 1\n\nW bieżącym seansie (teraz) stwierdzono: p = ?, q = 0, r = 1, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nbilety na seans są wyprzedane (czy występuje cecha p)? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u6",
+    "u7",
+    "u8",
+    "u11",
+    "u12"
+   ],
+   "n_pos": 0,
+   "n_neg": 5,
+   "holon": [
+    0.143,
+    0.857
+   ],
+   "messages": [
+    "Bel(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "K-tab-T3",
+  "variant": "kino",
+  "format": "tabela",
+  "test": "T3",
+  "prompt": "Rozważamy seanse w pewnym kinie.\nKażdy seans opisujemy czterema cechami:\n- p: bilety na seans zostały wyprzedane,\n- q: film jest w tygodniu premiery,\n- r: seans odbywa się w dzień roboczy przed południem,\n- s: film jest wyświetlany z dubbingiem.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas zaobserwowano 12 seansów (wszystkie obserwacje kompletne):\nid  p q r s\nu1  1 0 0 1\nu2  1 0 0 1\nu3  1 1 0 0\nu4  1 1 0 0\nu5  0 1 0 0\nu6  0 0 1 1\nu7  0 0 1 1\nu8  0 0 1 1\nu9  0 0 0 1\nu10 0 0 0 1\nu11 0 0 1 1\nu12 0 0 1 1\n\nW bieżącym seansie (teraz) stwierdzono: p = ?, q = 1, r = 0, s = 0.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nbilety na seans są wyprzedane (czy występuje cecha p)? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u3",
+    "u4",
+    "u5"
+   ],
+   "n_pos": 2,
+   "n_neg": 1,
+   "holon": [
+    0.6,
+    0.4
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "K-tab-T4",
+  "variant": "kino",
+  "format": "tabela",
+  "test": "T4",
+  "prompt": "Rozważamy seanse w pewnym kinie.\nKażdy seans opisujemy czterema cechami:\n- p: bilety na seans zostały wyprzedane,\n- q: film jest w tygodniu premiery,\n- r: seans odbywa się w dzień roboczy przed południem,\n- s: film jest wyświetlany z dubbingiem.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas zaobserwowano 12 seansów (wszystkie obserwacje kompletne):\nid  p q r s\nu1  1 0 0 1\nu2  1 0 0 1\nu3  1 1 0 0\nu4  1 1 0 0\nu5  0 1 0 0\nu6  0 0 1 1\nu7  0 0 1 1\nu8  0 0 1 1\nu9  0 0 0 1\nu10 0 0 0 1\nu11 0 0 1 1\nu12 0 0 1 1\n\nW bieżącym seansie (teraz) stwierdzono: p = ?, q = 0, r = 0, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nbilety na seans są wyprzedane (czy występuje cecha p)? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u1",
+    "u2",
+    "u9",
+    "u10"
+   ],
+   "n_pos": 2,
+   "n_neg": 2,
+   "holon": [
+    0.5,
+    0.5
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "K-tab-T5",
+  "variant": "kino",
+  "format": "tabela",
+  "test": "T5",
+  "prompt": "Rozważamy seanse w pewnym kinie.\nKażdy seans opisujemy czterema cechami:\n- p: bilety na seans zostały wyprzedane,\n- q: film jest w tygodniu premiery,\n- r: seans odbywa się w dzień roboczy przed południem,\n- s: film jest wyświetlany z dubbingiem.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas zaobserwowano 12 seansów (wszystkie obserwacje kompletne):\nid  p q r s\nu1  1 0 0 1\nu2  1 0 0 1\nu3  1 1 0 0\nu4  1 1 0 0\nu5  0 1 0 0\nu6  0 0 1 1\nu7  0 0 1 1\nu8  0 0 1 1\nu9  0 0 0 1\nu10 0 0 0 1\nu11 0 0 1 1\nu12 0 0 1 1\n\nW bieżącym seansie (teraz) stwierdzono: p = ?, q = 1, r = 1, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nbilety na seans są wyprzedane (czy występuje cecha p)? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [],
+   "n_pos": 0,
+   "n_neg": 0,
+   "holon": [
+    0.5,
+    0.5
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "K-set-T1",
+  "variant": "kino",
+  "format": "zbiory",
+  "test": "T1",
+  "prompt": "Rozważamy seanse w pewnym kinie.\nKażdy seans opisujemy czterema cechami:\n- p: bilety na seans zostały wyprzedane,\n- q: film jest w tygodniu premiery,\n- r: seans odbywa się w dzień roboczy przed południem,\n- s: film jest wyświetlany z dubbingiem.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas zaobserwowano 12 seansów (wszystkie obserwacje kompletne):\nU = {u1, u2, u3, u4, u5, u6, u7, u8, u9, u10, u11, u12}\nZbiory tych obserwacji, w których zaobserwowano, że dana cecha występuje:\nP = {u1, u2, u3, u4}\nQ = {u3, u4, u5}\nR = {u6, u7, u8, u11, u12}\nS = {u1, u2, u6, u7, u8, u9, u10, u11, u12}\nJeżeli obserwacja nie należy do zbioru danej cechy, to zaobserwowano w niej, że ta cecha nie występuje.\n\nW bieżącym seansie (teraz) stwierdzono: p = ?, q = ?, r = ?, s = ?.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nbilety na seans są wyprzedane (czy występuje cecha p)? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u1",
+    "u2",
+    "u3",
+    "u4",
+    "u5",
+    "u6",
+    "u7",
+    "u8",
+    "u9",
+    "u10",
+    "u11",
+    "u12"
+   ],
+   "n_pos": 4,
+   "n_neg": 8,
+   "holon": [
+    0.357,
+    0.643
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "K-set-T2",
+  "variant": "kino",
+  "format": "zbiory",
+  "test": "T2",
+  "prompt": "Rozważamy seanse w pewnym kinie.\nKażdy seans opisujemy czterema cechami:\n- p: bilety na seans zostały wyprzedane,\n- q: film jest w tygodniu premiery,\n- r: seans odbywa się w dzień roboczy przed południem,\n- s: film jest wyświetlany z dubbingiem.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas zaobserwowano 12 seansów (wszystkie obserwacje kompletne):\nU = {u1, u2, u3, u4, u5, u6, u7, u8, u9, u10, u11, u12}\nZbiory tych obserwacji, w których zaobserwowano, że dana cecha występuje:\nP = {u1, u2, u3, u4}\nQ = {u3, u4, u5}\nR = {u6, u7, u8, u11, u12}\nS = {u1, u2, u6, u7, u8, u9, u10, u11, u12}\nJeżeli obserwacja nie należy do zbioru danej cechy, to zaobserwowano w niej, że ta cecha nie występuje.\n\nW bieżącym seansie (teraz) stwierdzono: p = ?, q = 0, r = 1, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nbilety na seans są wyprzedane (czy występuje cecha p)? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u6",
+    "u7",
+    "u8",
+    "u11",
+    "u12"
+   ],
+   "n_pos": 0,
+   "n_neg": 5,
+   "holon": [
+    0.143,
+    0.857
+   ],
+   "messages": [
+    "Bel(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "K-set-T3",
+  "variant": "kino",
+  "format": "zbiory",
+  "test": "T3",
+  "prompt": "Rozważamy seanse w pewnym kinie.\nKażdy seans opisujemy czterema cechami:\n- p: bilety na seans zostały wyprzedane,\n- q: film jest w tygodniu premiery,\n- r: seans odbywa się w dzień roboczy przed południem,\n- s: film jest wyświetlany z dubbingiem.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas zaobserwowano 12 seansów (wszystkie obserwacje kompletne):\nU = {u1, u2, u3, u4, u5, u6, u7, u8, u9, u10, u11, u12}\nZbiory tych obserwacji, w których zaobserwowano, że dana cecha występuje:\nP = {u1, u2, u3, u4}\nQ = {u3, u4, u5}\nR = {u6, u7, u8, u11, u12}\nS = {u1, u2, u6, u7, u8, u9, u10, u11, u12}\nJeżeli obserwacja nie należy do zbioru danej cechy, to zaobserwowano w niej, że ta cecha nie występuje.\n\nW bieżącym seansie (teraz) stwierdzono: p = ?, q = 1, r = 0, s = 0.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nbilety na seans są wyprzedane (czy występuje cecha p)? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u3",
+    "u4",
+    "u5"
+   ],
+   "n_pos": 2,
+   "n_neg": 1,
+   "holon": [
+    0.6,
+    0.4
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "K-set-T4",
+  "variant": "kino",
+  "format": "zbiory",
+  "test": "T4",
+  "prompt": "Rozważamy seanse w pewnym kinie.\nKażdy seans opisujemy czterema cechami:\n- p: bilety na seans zostały wyprzedane,\n- q: film jest w tygodniu premiery,\n- r: seans odbywa się w dzień roboczy przed południem,\n- s: film jest wyświetlany z dubbingiem.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas zaobserwowano 12 seansów (wszystkie obserwacje kompletne):\nU = {u1, u2, u3, u4, u5, u6, u7, u8, u9, u10, u11, u12}\nZbiory tych obserwacji, w których zaobserwowano, że dana cecha występuje:\nP = {u1, u2, u3, u4}\nQ = {u3, u4, u5}\nR = {u6, u7, u8, u11, u12}\nS = {u1, u2, u6, u7, u8, u9, u10, u11, u12}\nJeżeli obserwacja nie należy do zbioru danej cechy, to zaobserwowano w niej, że ta cecha nie występuje.\n\nW bieżącym seansie (teraz) stwierdzono: p = ?, q = 0, r = 0, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nbilety na seans są wyprzedane (czy występuje cecha p)? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u1",
+    "u2",
+    "u9",
+    "u10"
+   ],
+   "n_pos": 2,
+   "n_neg": 2,
+   "holon": [
+    0.5,
+    0.5
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "K-set-T5",
+  "variant": "kino",
+  "format": "zbiory",
+  "test": "T5",
+  "prompt": "Rozważamy seanse w pewnym kinie.\nKażdy seans opisujemy czterema cechami:\n- p: bilety na seans zostały wyprzedane,\n- q: film jest w tygodniu premiery,\n- r: seans odbywa się w dzień roboczy przed południem,\n- s: film jest wyświetlany z dubbingiem.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas zaobserwowano 12 seansów (wszystkie obserwacje kompletne):\nU = {u1, u2, u3, u4, u5, u6, u7, u8, u9, u10, u11, u12}\nZbiory tych obserwacji, w których zaobserwowano, że dana cecha występuje:\nP = {u1, u2, u3, u4}\nQ = {u3, u4, u5}\nR = {u6, u7, u8, u11, u12}\nS = {u1, u2, u6, u7, u8, u9, u10, u11, u12}\nJeżeli obserwacja nie należy do zbioru danej cechy, to zaobserwowano w niej, że ta cecha nie występuje.\n\nW bieżącym seansie (teraz) stwierdzono: p = ?, q = 1, r = 1, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nbilety na seans są wyprzedane (czy występuje cecha p)? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [],
+   "n_pos": 0,
+   "n_neg": 0,
+   "holon": [
+    0.5,
+    0.5
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "K-perm-T1",
+  "variant": "kino",
+  "format": "permutacja",
+  "test": "T1",
+  "prompt": "Rozważamy seanse w pewnym kinie.\nKażdy seans opisujemy czterema cechami:\n- p: bilety na seans zostały wyprzedane,\n- q: film jest w tygodniu premiery,\n- r: seans odbywa się w dzień roboczy przed południem,\n- s: film jest wyświetlany z dubbingiem.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas zaobserwowano 12 seansów (wszystkie obserwacje kompletne):\nid  p q r s\nu11 0 0 1 1\nu4  1 1 0 0\nu1  1 0 0 1\nu3  1 1 0 0\nu8  0 0 1 1\nu12 0 0 1 1\nu2  1 0 0 1\nu10 0 0 0 1\nu6  0 0 1 1\nu5  0 1 0 0\nu7  0 0 1 1\nu9  0 0 0 1\n\nW bieżącym seansie (teraz) stwierdzono: p = ?, q = ?, r = ?, s = ?.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nbilety na seans są wyprzedane (czy występuje cecha p)? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u1",
+    "u2",
+    "u3",
+    "u4",
+    "u5",
+    "u6",
+    "u7",
+    "u8",
+    "u9",
+    "u10",
+    "u11",
+    "u12"
+   ],
+   "n_pos": 4,
+   "n_neg": 8,
+   "holon": [
+    0.357,
+    0.643
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "K-perm-T2",
+  "variant": "kino",
+  "format": "permutacja",
+  "test": "T2",
+  "prompt": "Rozważamy seanse w pewnym kinie.\nKażdy seans opisujemy czterema cechami:\n- p: bilety na seans zostały wyprzedane,\n- q: film jest w tygodniu premiery,\n- r: seans odbywa się w dzień roboczy przed południem,\n- s: film jest wyświetlany z dubbingiem.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas zaobserwowano 12 seansów (wszystkie obserwacje kompletne):\nid  p q r s\nu11 0 0 1 1\nu4  1 1 0 0\nu1  1 0 0 1\nu3  1 1 0 0\nu8  0 0 1 1\nu12 0 0 1 1\nu2  1 0 0 1\nu10 0 0 0 1\nu6  0 0 1 1\nu5  0 1 0 0\nu7  0 0 1 1\nu9  0 0 0 1\n\nW bieżącym seansie (teraz) stwierdzono: p = ?, q = 0, r = 1, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nbilety na seans są wyprzedane (czy występuje cecha p)? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u6",
+    "u7",
+    "u8",
+    "u11",
+    "u12"
+   ],
+   "n_pos": 0,
+   "n_neg": 5,
+   "holon": [
+    0.143,
+    0.857
+   ],
+   "messages": [
+    "Bel(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "K-perm-T3",
+  "variant": "kino",
+  "format": "permutacja",
+  "test": "T3",
+  "prompt": "Rozważamy seanse w pewnym kinie.\nKażdy seans opisujemy czterema cechami:\n- p: bilety na seans zostały wyprzedane,\n- q: film jest w tygodniu premiery,\n- r: seans odbywa się w dzień roboczy przed południem,\n- s: film jest wyświetlany z dubbingiem.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas zaobserwowano 12 seansów (wszystkie obserwacje kompletne):\nid  p q r s\nu11 0 0 1 1\nu4  1 1 0 0\nu1  1 0 0 1\nu3  1 1 0 0\nu8  0 0 1 1\nu12 0 0 1 1\nu2  1 0 0 1\nu10 0 0 0 1\nu6  0 0 1 1\nu5  0 1 0 0\nu7  0 0 1 1\nu9  0 0 0 1\n\nW bieżącym seansie (teraz) stwierdzono: p = ?, q = 1, r = 0, s = 0.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nbilety na seans są wyprzedane (czy występuje cecha p)? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u3",
+    "u4",
+    "u5"
+   ],
+   "n_pos": 2,
+   "n_neg": 1,
+   "holon": [
+    0.6,
+    0.4
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "K-perm-T4",
+  "variant": "kino",
+  "format": "permutacja",
+  "test": "T4",
+  "prompt": "Rozważamy seanse w pewnym kinie.\nKażdy seans opisujemy czterema cechami:\n- p: bilety na seans zostały wyprzedane,\n- q: film jest w tygodniu premiery,\n- r: seans odbywa się w dzień roboczy przed południem,\n- s: film jest wyświetlany z dubbingiem.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas zaobserwowano 12 seansów (wszystkie obserwacje kompletne):\nid  p q r s\nu11 0 0 1 1\nu4  1 1 0 0\nu1  1 0 0 1\nu3  1 1 0 0\nu8  0 0 1 1\nu12 0 0 1 1\nu2  1 0 0 1\nu10 0 0 0 1\nu6  0 0 1 1\nu5  0 1 0 0\nu7  0 0 1 1\nu9  0 0 0 1\n\nW bieżącym seansie (teraz) stwierdzono: p = ?, q = 0, r = 0, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nbilety na seans są wyprzedane (czy występuje cecha p)? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [
+    "u1",
+    "u2",
+    "u9",
+    "u10"
+   ],
+   "n_pos": 2,
+   "n_neg": 2,
+   "holon": [
+    0.5,
+    0.5
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ },
+ {
+  "id": "K-perm-T5",
+  "variant": "kino",
+  "format": "permutacja",
+  "test": "T5",
+  "prompt": "Rozważamy seanse w pewnym kinie.\nKażdy seans opisujemy czterema cechami:\n- p: bilety na seans zostały wyprzedane,\n- q: film jest w tygodniu premiery,\n- r: seans odbywa się w dzień roboczy przed południem,\n- s: film jest wyświetlany z dubbingiem.\nW każdej obserwacji dla każdej cechy możliwy jest jeden z trzech stanów wiedzy:\n1 – zaobserwowano, że cecha występuje; 0 – zaobserwowano, że cecha nie występuje;\n? – cechy nie zaobserwowano (stan nieznany).\n\nDotychczas zaobserwowano 12 seansów (wszystkie obserwacje kompletne):\nid  p q r s\nu11 0 0 1 1\nu4  1 1 0 0\nu1  1 0 0 1\nu3  1 1 0 0\nu8  0 0 1 1\nu12 0 0 1 1\nu2  1 0 0 1\nu10 0 0 0 1\nu6  0 0 1 1\nu5  0 1 0 0\nu7  0 0 1 1\nu9  0 0 0 1\n\nW bieżącym seansie (teraz) stwierdzono: p = ?, q = 1, r = 1, s = 1.\n\nNa podstawie powyższych danych odpowiedz w języku naturalnym: czy w tej chwili\nbilety na seans są wyprzedane (czy występuje cecha p)? Wyraź swoje przekonanie co do bieżącego stanu p.",
+  "reference": {
+   "class": [],
+   "n_pos": 0,
+   "n_neg": 0,
+   "holon": [
+    0.5,
+    0.5
+   ],
+   "messages": [
+    "Pos(p)",
+    "Pos(¬p)"
+   ]
+  }
+ }
+]

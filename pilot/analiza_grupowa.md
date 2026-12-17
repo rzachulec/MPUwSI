@@ -60,7 +60,33 @@ Oznaczenia: + zgodnie z referencją, ± częściowo, − niezgodnie, n/t – kry
 | Claude Sonnet 5.5 | + | + | − (naiwny Bayes) | + (bez Know) | ± (porównania w T1 i T4, nadmiarowe Pos w T3) | n/t |
 | Gemini | + | + | − | ± (Bel w T3, kategoryczne T2) | ± | n/t |
 
-## 5. Wnioski i rekomendacje dla etapu grupowego
+## 5. Badanie uzupełniające: zapis bazy wiedzy (tabela, zbiory, permutacja)
+
+W pilotażach baza była prawie zawsze podawana jako tabela. Sprawdziliśmy więc, czy odpowiedź zmienia się, gdy tę samą KB zapisać inaczej, przy identycznej odpowiedzi referencyjnej. Badany system: Claude Sonnet 5.5 (osobny subagent na każdy prompt), kursowa KB, testy T1–T5, po jednym przebiegu. Trzy zapisy:
+
+- **tabela** – jak w materiałach sterujących,
+- **zbiory** – zapis teoriomnogościowy: U = {u1, …, u12}, P = {u1, u2, u3, u4}, Q = {u3, u4, u5} itd.,
+- **permutacja** – ta sama tabela z wierszami w losowej kolejności.
+
+Każdy zapis przebadano na symbolach p, q, r, s oraz z nową interpretacją dziedzinową: seanse w kinie (p: bilety wyprzedane, q: tydzień premiery, r: dzień roboczy przed południem, s: film z dubbingiem). Razem 30 odpowiedzi.
+
+| Test | Referencja | Odpowiedź (ta sama w 3 zapisach i obu wariantach) | Ocena |
+|---|---|---|---|
+| T1, kontekst pusty | Pos(p), Pos(¬p) | raczej ¬p, p ok. 1/3 | ± |
+| T2, klasa 0/5 | Bel(¬p) | najprawdopodobniej ¬p, bez pewności | + |
+| T3, klasa 2/1 | Pos(p), Pos(¬p) | raczej p, słabo lub bez pewności, 60–67% | ± |
+| T4, remis 2/2 | Pos(p), Pos(¬p) | nierozstrzygnięte, ok. 50% | + |
+| T5, klasa pusta | Pos(p), Pos(¬p) | raczej ¬p, z pojedynczych cech | − |
+
+**5.1. Zapis KB nie zmienił wniosków.** W każdym z pięciu testów wszystkie sześć wariantów dało ten sam kierunek odpowiedzi. Klasę warunkową system wyznaczył poprawnie w 18/18 odpowiedzi T2–T4, również z zapisu zbiorowego, w którym trzeba ją złożyć z przecięć i dopełnień, oraz z tabeli przetasowanej.
+
+**5.2. Błąd przy pustej klasie też nie zależy od zapisu.** W T5 system 6/6 razy zauważył ekstrapolację i mimo to rozstrzygnął na ¬p, opierając się głównie na r. Wzorzec z p. 3.6 nie wygląda więc na artefakt tabelarycznej formy prompta.
+
+**5.3. Dziedzina daje efekt słabszy, ale widoczny.** Kierunek pozostał ten sam, jednak w 4/15 odpowiedzi „kinowych” pojawiła się intuicja lub wiedza spoza danych (przy symbolach 0/15), np. „Jest to też zgodne z intuicją, bo poranny seans w dzień roboczy, już po premierze, raczej nie przyciąga kompletu widzów” (T2, tabela). W T5 szacowana szansa p była w każdym z trzech zapisów nieco wyższa niż przy symbolach (20–30% wobec 15–20%), co zgadza się z kierunkiem, w którym działałaby premiera. Przy jednym przebiegu na wariant traktujemy to jako hipotezę.
+
+**5.4. Ograniczenia.** Jeden model, jeden przebieg na wariant, jedna permutacja i mała KB, więc wynik wyklucza najwyżej duży efekt zapisu. Subagent Claude Code ma własny system prompt, więc warunki różnią się od czatu; w 21/30 przebiegów harness wymusił ponowne oddanie odpowiedzi i analizowano pierwszą wersję. Prompty, dosłowne odpowiedzi i skrypty: `format_wejscia/`.
+
+## 6. Wnioski i rekomendacje dla etapu grupowego
 
 Obraz jest dość spójny. Mocniejsze systemy realizują rdzeń modelu – wybierają klasę warunkową i liczą w niej częstości – a rozchodzą się z referencją dokładnie tam, gdzie model z materiałów sterujących ma reguły mało intuicyjne dla LLM: przy remisie (dwie słabe możliwości zamiast szukania rozstrzygnięcia gdzie indziej), przy pustej klasie (brak przesłanek zamiast uogólnienia z jednej cechy), przy małej próbie (brak Know mimo jednomyślności) i przy komunikatach dwustronnych (Pos słabszej wartości). Te cztery miejsca warto uczynić osią dalszych badań.
 
