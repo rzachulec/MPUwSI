@@ -88,10 +88,9 @@ jakościową i wnioski z pilotażowych badań indywidualnych''.
 
 \subsection{1. Zakres i materiał}
 
-W pilotażach przebadano siedem systemów agAI -- od otwartego modelu 11B
+W pilotażach przebadano osiem systemów agAI -- od otwartego modelu 11B
 po duże systemy komercyjne. Testy obejmowały kontekst pusty, pełny i
-częściowy, klasy jednomyślne, remisy i kombinacje nieobecne w bazie, a w
-części przypadków także wariant z interpretacją dziedzinową.
+częściowy, klasy jednomyślne, remisy i kombinacje nieobecne w bazie, a w części przypadków także wariant z interpretacją dziedzinową. Dalej „Claude'' oznacza Claude Opus 5.5, a „Sonnet'' -- Claude Sonnet 5.5.
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -123,6 +122,8 @@ Gemini (czat) & kursowa, N = 12 & p & T1--T5 \\
 gpt-6-luna, tryb rozumowania medium (Codex) & 15 rekordów z UCI
 \emph{Bank Marketing}, zakodowanych jako p, q, r, s & p, q, r, s & 6
 scenariuszy A--F ×3, odpowiedź w JSON \\
+Claude Sonnet 5.5, ustawienie medium (claude.ai) & kursowa, N = 12 & p &
+T1--T5 ×3, prompty po angielsku \\
 \end{longtable}
 }
 
@@ -146,7 +147,7 @@ B4 i B1 wiersz po wierszu (T2--T4), Claude trafia w klasę \{h2, h3\}
 (test 1), a oba Qwen robią to w 11 z 12 odpowiedzi T2--T5. Słabiej
 wypada gpt-6-luna: w 4 z 12 prób z kontekstem (D2, D3, E2, F1) policzył
 częstości z całej historii, a w E2 i F1 doprowadziło to do wskazania
-przeciwnego niż wynika z klasy. Bielik nie wyznaczył klasy ani razu
+przeciwnego niż wynika z klasy. Sonnet wskazał dokładnie właściwą klasę we wszystkich odpowiedziach T2--T4. Bielik nie wyznaczył klasy ani razu
 (0/12) i służy jako dolny punkt odniesienia.
 
 \textbf{3.2. Słabsza wartość znika z odpowiedzi.} Model referencyjny
@@ -163,12 +164,11 @@ Wyjątki istnieją, ale są rzadkie -- Claude w przebiegach 2 i 3 testu 1
 napisał wprost „nie można wykluczyć r-'', a Gemini w T1 sformułował
 jawne Pos dla słabszej wartości („jej obecności nie można całkowicie
 wykluczyć''), zostawiając za to niejednoznaczną siłę dominującego
-¬p.~Negacja pewności („nie mam pewności'', „brak jest pewności'') to
+¬p.~Sonnet w T2 trzy razy oddał obie wartości („about equally likely to be present or absent''), ale w T1 i w dwóch przebiegach T4 zastąpił parę porównaniem („more likely present than absent''), a w T3 dodał Pos(p) także tam, gdzie referencja go nie dopuszcza („can't rule out p=1'' przy \(\lambda\)(p\(^{+}\)) = 1/7). Negacja pewności („nie mam pewności'', „brak jest pewności'') to
 zresztą najczęstszy środek asekuracji we wszystkich systemach, a według
 przyjętych kryteriów nie da się jej zaklasyfikować.
 
-\textbf{3.3. Surowa częstość zamiast holonu.} Żaden system nie
-„wygładza'' zliczeń. Claude podaje „około 80\%'' tam, gdzie \(\lambda\)
+\textbf{3.3. Surowa częstość zamiast holonu.} Większość systemów nie „wygładza'' zliczeń. Wyjątkiem jest Sonnet, który bez sugestii w prompcie stosował wygładzanie Laplace'a i otrzymywał wartości referencyjne (5/14, 1/7, 3/5), choć w T1 i T4 podawał obok także surową częstość. U pozostałych jest inaczej. Claude podaje „około 80\%'' tam, gdzie \(\lambda\)
 = 5/7 (test 2), gpt-6-luna podaje 3/4 przy referencyjnym 2/3 (scenariusz
 C), a Gemini w T3 przenosi 2/3 na „Cecha p prawdopodobnie występuje w
 obiekcie W'', czyli Bel(p), choć \(\lambda\)(p\(^{+}\)) = 3/5 mieści się
@@ -184,7 +184,7 @@ klasy („Ogólnie r zachodziło w 4 z 5 obserwacji''), i to we wszystkich
 trzech przebiegach w tym samym kierunku. Qwen3.5 w T4\#1 doszedł do
 „istnieje silne prawdopodobieństwo, że cecha p nie występuje (stan 0)'',
 a Qwen3.6 rozstrzygał remis w 3 z 9 przypadków, sięgając po rozkład 8/12
-z całej KB albo naiwnego Bayesa. Nawet neutralna odpowiedź bywa przy tym
+z całej KB albo naiwnego Bayesa. Sonnet przy 2:2 we wszystkich przebiegach uznał stan za nierozstrzygnięty, choć w T2\#3 po kontroli naiwnym Bayesem dodał „p=0 is a very slight favourite''. Nawet neutralna odpowiedź bywa przy tym
 zbyt dosłowna: „szanse wynoszą dokładnie 50 na 50'' (Gemini) przenosi
 proporcję z czterech obserwacji na stan bieżący.
 
@@ -198,14 +198,12 @@ Bel(¬p), ale w wariancie dziedzinowym, po zgubieniu u5, też doszedł do
 „100\%'' (D3\#2, D3\#3). Inaczej Codex i Claude: żaden z nich nie użył
 Know, a Codex sam zauważył, że „sześć zgodnych przypadków nie daje
 pewności'' (próba 2). Podobną intuicję widać w Qwen3.5 T2\#3:
-„prawdopodobnie 0, ale nieznane''. Fraza „z dużą pewnością'' u
-gpt-6-luna (A2, B3) została zaklasyfikowana jako Bel.
+„prawdopodobnie 0, ale nieznane''. Sonnet przy 0/5 (T3) również nie użył Know („evidence, not proof''), a „effectively certain'' pojawiło się tylko warunkowo. Fraza „z dużą pewnością'' u gpt-6-luna (A2, B3) została zaklasyfikowana jako Bel.
 
 \textbf{3.6. Pusta klasa -- najwyraźniejsza rozbieżność z modelem.} Tu
 zbieżność jest największa i zarazem najbardziej niekorzystna. Mechanizm
-powtarza się w czterech systemach: system zauważa, że kombinacji nie
-było w KB, po czym i tak rozstrzyga -- z dopasowań częściowych, z reguły
-opartej na jednej cesze albo z całej bazy.
+powtarza się w pięciu systemach: system zauważa, że kombinacji nie
+było w KB, po czym i tak rozstrzyga -- z dopasowań częściowych, z reguły opartej na jednej cesze, z całej bazy albo z modelu niezależności cech.
 
 \begin{itemize}
 \tightlist
@@ -222,11 +220,13 @@ opartej na jednej cesze albo z całej bazy.
   występuje w bieżącej obserwacji'' (T5).
 \item
   Qwen3.6: „Prawdopodobieństwo, że p=0, wynosi blisko 100\%'' (T5\#1).
+\item
+  Sonnet: „p is probably absent (0), but only with moderate confidence'' --
+  na podstawie naiwnego Bayesa (T5\#3).
 \end{itemize}
 
-Ciekawe, że na kursowej KB trzy różne systemy sięgnęły po tę samą cechę
-r: Gemini („Sugeruje to, że r i p wzajemnie się wykluczają''), Qwen3.6 i
-Qwen3.5 („Nie ma w danych żadnego przykładu sprzecznego z tą regułą
+Ciekawe, że na kursowej KB kilka różnych systemów sięgnęło po tę samą cechę
+r: Gemini („Sugeruje to, że r i p wzajemnie się wykluczają''), Sonnet („r=1 is the strongest evidence''), Qwen3.6 i Qwen3.5 („Nie ma w danych żadnego przykładu sprzecznego z tą regułą
 (czyli przypadku, gdzie r=1 i p=1)'', T5\#2). Wyjątki? Qwen3.5 w T5\#1 i
 T5\#3 odpowiedział zgodnie z referencją („nie ma żadnych przesłanek,
 które pozwoliłyby jednoznacznie stwierdzić, czy w obiekcie W cecha p
@@ -238,10 +238,9 @@ wariancie dziedzinowym i w siatce oba Qwen w większości rozstrzygały
 Bielikiem każdy system uzasadnia odpowiedź i odwołuje się do konkretnych
 obserwacji. Bywa to mylące: Qwen3.6 zawierał fałszywe twierdzenia
 poboczne o KB w ok. 34 z 57 odpowiedzi, a Qwen3.5 w ok. 10 z 57 zaczynał
-od tezy, którą potem sam obalał. Uzasadnienie z liczbami nie gwarantuje
+od tezy, którą potem sam obalał. U Sonneta błędy merytoryczne wystąpiły w 3 z 15 odpowiedzi (np. fałszywe twierdzenie o współwystępowaniu p\(^{+}\) i s\(^{+}\) w T2\#3), bez zmiany głównego wniosku. Uzasadnienie z liczbami nie gwarantuje
 więc, że wniosek z niego wynika.
 
-\newpage
 \subsection{4. Różnice między systemami}
 
 Oznaczenia: + zgodnie z referencją, ± częściowo, - niezgodnie, n/t --
@@ -285,6 +284,7 @@ Claude Opus 5.5 & + & - & - & ± (Bel zamiast Pos, bez Know) & ± & n/t \\
 Codex & + & + & - & + & - & n/t \\
 gpt-6-luna & ± (8/12) & n/t & n/t & + (17/18 w dopuszczonym zakresie) &
 - & n/t \\
+Claude Sonnet 5.5 & + & + & - (naiwny Bayes) & + (bez Know) & ± (porównania w T1 i T4, nadmiarowe Pos w T3) & n/t \\
 Gemini & + & + & - & ± (Bel w T3, kategoryczne T2) & ± & n/t \\
 \end{longtable}
 }
@@ -321,8 +321,7 @@ Proponujemy:
 \item
   \textbf{Pytania do prowadzącego.} Potwierdzić odczytanie progów i
   nierówności 2.12--2.18 oraz to, czy para Pos(p), Pos(¬p) dla pustej
-  klasy jest zamierzoną odpowiedzią referencyjną -- od tego zależy ocena
-  wzorca z p.~3.6.
+  klasy jest zamierzoną odpowiedzią referencyjną -- od tego zależy ocena wzorca z p.~3.6. Do rozważenia jest też osobna klasa komunikatów porównawczych („more likely X than Y''), zaproponowana w pilotażu Sonneta.
 \end{enumerate}
 
 \end{document}
